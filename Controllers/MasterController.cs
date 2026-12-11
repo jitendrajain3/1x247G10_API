@@ -156,28 +156,28 @@ namespace BigBossClone.Controllers
                                             switch (masterDataFilter.Tables[0].Rows[i]["UserType"].ToString())
                                             {
                                                 case "pl":
-                                                    UrlLink = "https://backuprcb98.com/";
+                                                    UrlLink = "https://batguru24.com/";
                                                     break;
                                                 case "dl":
-                                                    UrlLink = "https://bakagent.rcb98.co/";
+                                                    UrlLink = "https://admin.batguru24.com/";
                                                     break;
                                                 case "mdl":
-                                                    UrlLink = "https://baksuper.rcb98.co/";
+                                                    UrlLink = "https://admin.batguru24.com/";
                                                     break;
                                                 case "admin":
-                                                    UrlLink = "http://bakmaster.rcb98.co/";
+                                                    UrlLink = "https://admin.batguru24.com/";
                                                     break;
                                                 case "sba":
-                                                    UrlLink = "https://baksub.rcb98.co/";
+                                                    UrlLink = "https://admin.batguru24.com/";
                                                     break;
                                                 case "adm":
-                                                    UrlLink = "https://bakadm.rcb98.co/";
+                                                    UrlLink = "https://admin.batguru24.com/";
                                                     break;
                                                 case "owner":
-                                                    UrlLink = "https://bakadm.rcb98.co/";
+                                                    UrlLink = "https://admin.batguru24.com/";
                                                     break;
                                                 case "sowner":
-                                                    UrlLink = "https://bakadm.rcb98.co/";
+                                                    UrlLink = "https://admin.batguru24.com/";
                                                     break;
                                                 default:
                                                     break;
