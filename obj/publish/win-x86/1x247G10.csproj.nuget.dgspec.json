@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Alphonic Latest\\Sixer1ExchPattern\\1x247G10\\1x247G10.csproj": {}
+    "D:\\Alphonic Latest\\Sixer1ExchPattern\\1x247G10\\1x247G10_API\\1x247G10.csproj": {}
   },
   "projects": {
-    "D:\\Alphonic Latest\\Sixer1ExchPattern\\1x247G10\\1x247G10.csproj": {
+    "D:\\Alphonic Latest\\Sixer1ExchPattern\\1x247G10\\1x247G10_API\\1x247G10.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Alphonic Latest\\Sixer1ExchPattern\\1x247G10\\1x247G10.csproj",
+        "projectUniqueName": "D:\\Alphonic Latest\\Sixer1ExchPattern\\1x247G10\\1x247G10_API\\1x247G10.csproj",
         "projectName": "1x247G10",
-        "projectPath": "D:\\Alphonic Latest\\Sixer1ExchPattern\\1x247G10\\1x247G10.csproj",
+        "projectPath": "D:\\Alphonic Latest\\Sixer1ExchPattern\\1x247G10\\1x247G10_API\\1x247G10.csproj",
         "packagesPath": "C:\\Users\\Raj\\.nuget\\packages\\",
-        "outputPath": "D:\\Alphonic Latest\\Sixer1ExchPattern\\1x247G10\\obj\\publish\\win-x86\\",
+        "outputPath": "D:\\Alphonic Latest\\Sixer1ExchPattern\\1x247G10\\1x247G10_API\\obj\\publish\\win-x86\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

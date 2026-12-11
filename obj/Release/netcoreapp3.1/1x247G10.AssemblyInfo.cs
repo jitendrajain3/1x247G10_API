@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("1x247G10")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+be485b206485a27bfcd8d7ddbe320ffee9934bd4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cf12dda24faa362b96c3edd8c9624807f000c836")]
 [assembly: System.Reflection.AssemblyProductAttribute("1x247G10")]
 [assembly: System.Reflection.AssemblyTitleAttribute("1x247G10")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
