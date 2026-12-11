@@ -341,6 +341,7 @@ namespace BigBossClone.Controllers
                                     objUserProfileData.SessionId = userData.Tables[0].Rows[0]["SessionId"].ToString();
                                     objUserProfileData.CompanyShare = userData.Tables[0].Rows[0]["CompanyShare"].ToString();
                                     objUserProfileData.CommType = userData.Tables[0].Rows[0]["CommType"].ToString();
+                                    objUserProfileData.UserType = User.GetUserIdOfLoginUser().ToString();
                                     response = Ok(new { Data = objUserProfileData, Status = ResponseStatus.Success });
                                 }
                             }
@@ -420,6 +421,7 @@ namespace BigBossClone.Controllers
                                         objUserProfileData.SessionId = userData.Tables[0].Rows[0]["SessionId"].ToString();
                                         objUserProfileData.CompanyShare = userData.Tables[0].Rows[0]["CompanyShare"].ToString();
                                         objUserProfileData.CommType = userData.Tables[0].Rows[0]["CommType"].ToString();
+                                        objUserProfileData.UserType = User.GetUserTypeOfLoginUser().ToString();
                                         response = Ok(new { Data = objUserProfileData, Status = ResponseStatus.Success });
                                     }
                                 }
